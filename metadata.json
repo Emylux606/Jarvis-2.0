@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS 2.0",
+  "description": "Immersive photorealistic 3D underground AI command facility featuring a multi-layered plasma reactor, custom GLSL shaders, procedural PBR architecture, Web Audio API reactivity, and live Gemini intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

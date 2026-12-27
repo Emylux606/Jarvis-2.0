@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oxanium", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --jarvis-bg: #070b11;
+  --jarvis-surface: rgba(9, 15, 24, 0.9);
+  --jarvis-surface-elevated: rgba(14, 22, 34, 0.94);
+  --jarvis-border: rgba(142, 184, 220, 0.16);
+  --jarvis-border-strong: rgba(56, 210, 255, 0.38);
+  --jarvis-text: #eef4fa;
+  --jarvis-muted: #93a7bc;
+  --jarvis-accent: #38d2ff;
+  --jarvis-warm: #f5a64a;
+  --jarvis-danger: #f45d5d;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--jarvis-bg);
+  color: var(--jarvis-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.jarvis-display {
+  font-family: var(--font-display);
+}
+
+.jarvis-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thin custom scrollbars for command drawer */
+.jarvis-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.jarvis-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.jarvis-scroll::-webkit-scrollbar-thumb {
+  background: rgba(142, 184, 220, 0.24);
+  border-radius: 3px;
+}
+.jarvis-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 210, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
